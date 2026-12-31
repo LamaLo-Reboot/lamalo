@@ -1,0 +1,31 @@
+# Sergio, Lamalo AI's assistant in the terminal
+
+> A terminal program (`lamalo`) to talk to Sergio, the assistant of Lamalo AI (https://lamalo.ai). Linux x86_64 only, glibc 2.39 or newer (Ubuntu 24.04 for instance). No Windows or Mac version yet.
+
+## Install
+
+    curl -fsSL https://github.com/LamaLo-Reboot/lamalo/releases/latest/download/install-cli.sh | sh
+    lamalo
+
+Then choose "Sign in with Lamalo AI" and agree in the browser window that opens.
+
+## Requirements
+
+- A Lamalo AI account. Sergio's messages use the same credits as chats on the website.
+- Docker, only to let Sergio read or change files on the computer.
+
+## Behaviour
+
+- Sergio searches the web, makes images and documents, uses the accounts connected to Lamalo AI, calls on your agents.
+- It asks before reading a folder (once per folder) and before changing, sending or deleting a file.
+- Lamalo AI saves what Sergio reads, local files included, in the conversation. Deleting the conversation deletes it.
+- "Do it yourself" runs image, audio, video, document and web tools directly. Some depend on your plan.
+- The program updates itself when it starts.
+- Languages: English, French, Spanish, German, Italian, Brazilian Portuguese.
+- Developers with an engine key: `lamalo --developer`.
+
+## Links
+
+- Page: https://lamalo-reboot.github.io/lamalo/
+- Releases (program, checksum, installer): https://github.com/LamaLo-Reboot/lamalo/releases
+- Source code: private.
