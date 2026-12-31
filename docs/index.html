@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio in your terminal · Lamalo AI</title>
+<meta name="description" content="Talk to Sergio, Lamalo AI's assistant, from your terminal. For Linux x86_64 with glibc 2.39 or newer. One line to install.">
+<link rel="canonical" href="https://lamalo-reboot.github.io/lamalo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lamalo AI">
+<meta property="og:title" content="Sergio, Lamalo AI's assistant, in your terminal">
+<meta property="og:description" content="Search the web, make images and documents, and work with your files when you allow it. For Linux.">
+<meta property="og:url" content="https://lamalo-reboot.github.io/lamalo/">
+<meta property="og:image" content="https://lamalo-reboot.github.io/lamalo/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" href="llms.txt" title="This page as plain text">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://lamalo.ai"><img src="assets/logo.webp" width="132" height="69" alt="Lamalo AI"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#files">Your files</a></li>
+        <li><a href="https://github.com/LamaLo-Reboot/lamalo/releases">Releases</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap">
+      <div class="pitch">
+        <h1 id="title"><span>Sergio</span>, <em>Lamalo AI's</em> assistant, in your terminal</h1>
+        <p class="lead">Ask in your own words. Sergio searches the web, makes images and documents, and works with the files on your computer when you allow it.</p>
+        <div class="command">
+          <pre><code>curl -fsSL https://<wbr>github.com/<wbr>LamaLo-Reboot/<wbr>lamalo/<wbr>releases/<wbr>latest/<wbr>download/<wbr>install-cli.sh | sh</code></pre>
+          <button type="button" hidden>Copy</button>
+        </div>
+        <p class="fits"><strong>Linux only</strong>, x86_64 with glibc 2.39 or newer (Ubuntu 24.04 for instance). You need a Lamalo AI account. <a href="#need">What you need</a></p>
+      </div>
+
+      <figure class="term">
+        <div class="screen" role="group" aria-label="Example of a talk with Sergio in the terminal">
+<pre class="logo" aria-hidden="true"> _                            _
+| |    __ _ _ __ ___   __ _  | |  ___
+| |   / _` | '_ ` _ \ / _` | | | / _ \
+| |__| (_| | | | | | | (_| | | || (_) |
+|_____\__,_|_| |_| |_|\__,_| |_| \___/</pre>
+          <p>Ask Sergio</p>
+          <p>Sergio asks before it changes anything.</p>
+          <p class="said"><b aria-hidden="true">›</b> Put a shopping list in my Documents folder: bread, eggs, milk.</p>
+          <div class="box">
+            <p>Sergio wants to read a folder</p>
+            <p>It wants to read this folder on your computer:</p>
+            <p class="in">/home/you/Documents</p>
+            <p>A yes covers everything inside it and is remembered on this computer.</p>
+          </div>
+          <p class="ask">Allow it? [y/N]: <kbd>y</kbd></p>
+          <p>Sergio:</p>
+          <p class="in">→ read /home/you/Documents</p>
+          <div class="box">
+            <p><strong>Please confirm this action</strong></p>
+            <p>Create or overwrite this file on your computer:</p>
+            <p class="in">/home/you/Documents/shopping.txt</p>
+            <p class="in">(16 characters will be written)</p>
+            <p class="add">+ bread<br>+ eggs<br>+ milk</p>
+          </div>
+          <p class="ask">Go ahead and run this? [y/N] (or 'a' to run it and stop asking about changing files this session): <kbd>y</kbd></p>
+          <p>Sergio:</p>
+          <p class="in">→ change /home/you/Documents/shopping.txt</p>
+          <p class="field"><b aria-hidden="true">›</b> <span>Say what you need…</span></p>
+          <p class="dim">Enter to send · Ctrl+V to paste an image · Ctrl+C to stop Sergio · empty message to leave</p>
+        </div>
+        <figcaption>An illustration with an example request. The questions and labels are the program's own.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="does">
+    <div class="wrap split">
+      <div>
+        <h2 id="does">What Sergio does</h2>
+        <p>Your conversations are saved in Lamalo AI, sorted by subject and marked as coming from Sergio. What Lamalo AI remembers about you, Sergio knows too.</p>
+      </div>
+      <ul class="rules">
+        <li>Searches the web.</li>
+        <li>Makes images and documents.</li>
+        <li>Uses the accounts you connected to Lamalo AI.</li>
+        <li>Calls on your agents.</li>
+        <li>Reads and changes files on your computer, when you allow it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="need" class="tint" aria-labelledby="need-title">
+    <div class="wrap">
+      <h2 id="need-title">What you need</h2>
+      <dl class="rows">
+        <div><dt>A Lamalo AI account</dt><dd>Sergio's messages use the same credits as your chats on the website.</dd></div>
+        <div><dt>Linux, x86_64</dt><dd>A 64-bit Intel or AMD computer with glibc 2.39 or newer, as in Ubuntu 24.04. There is no Windows or Mac version yet.</dd></div>
+        <div><dt>Docker, for local files only</dt><dd>Needed if you want Sergio to read or change files on your computer. Everything else works without it.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap narrow">
+      <h2 id="install-title">Install and sign in</h2>
+      <ol class="steps">
+        <li>
+          <p>Open a terminal, paste this line and press Enter.</p>
+          <div class="command">
+            <pre><code>curl -fsSL https://<wbr>github.com/<wbr>LamaLo-Reboot/<wbr>lamalo/<wbr>releases/<wbr>latest/<wbr>download/<wbr>install-cli.sh | sh</code></pre>
+            <button type="button" hidden>Copy</button>
+          </div>
+          <p class="note">The installer checks that your computer can run the program and that the download is intact.</p>
+        </li>
+        <li>
+          <p>Start the program.</p>
+          <div class="command">
+            <pre><code>lamalo</code></pre>
+            <button type="button" hidden>Copy</button>
+          </div>
+          <p class="note">If the terminal answers “command not found”, open a new terminal window and try again.</p>
+        </li>
+        <li>
+          <p>Choose <strong>Sign in with Lamalo AI</strong>, agree in the browser window that opens, and come back to the terminal.</p>
+        </li>
+      </ol>
+      <details>
+        <summary>Install by hand</summary>
+        <p>Download <code>lamalo</code> and <code>lamalo.sha256</code> from the <a href="https://github.com/LamaLo-Reboot/lamalo/releases/latest">latest release</a> into the same folder, open a terminal there, then:</p>
+        <div class="command">
+<pre><code>sha256sum -c lamalo.sha256     # must answer: lamalo: OK
+chmod +x lamalo
+mkdir -p ~/.local/bin &amp;&amp; mv lamalo ~/.local/bin/</code></pre>
+          <button type="button" hidden>Copy</button>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="tint" aria-labelledby="diy">
+    <div class="wrap">
+      <h2 id="diy">Do it yourself</h2>
+      <p class="intro">The menu also runs tools directly, without a conversation. They use your credits, and results are saved in your Downloads and in your Lamalo AI library. Which image, audio and video tools you get depends on your plan, and so does the web page check.</p>
+      <dl class="rows tools">
+        <div><dt>Images</dt><dd>Text to Image, Image Edition, Background Remover, Background Replacer, Image Upscaler, Image Extender, Sketch to Image, Image Variation, Web &amp; Product Page Design</dd></div>
+        <div><dt>Audio</dt><dd>Text to Voice, Sound Effects, Change the Voice, Remove Noise, Split Stems, Convert Audio, Compress Audio</dd></div>
+        <div><dt>Video</dt><dd>Text to Video, Image to Video, Start &amp; End Image to Video, New Scene from Your Images, Multi-shot video, Extend Video, Make a Photo Talk, Lip-Sync, Animate Character, Add a Voice, Upscale Quality, Remove background, Change frame rate, Sound Effect</dd></div>
+        <div><dt>Documents</dt><dd>Get the text of a document, Pull out information, Make a PowerPoint, Change a PowerPoint</dd></div>
+        <div><dt>Web</dt><dd>Search the web, Deep search, Ask a website, Check a web page</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="files" aria-labelledby="files-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="files-title">Your files stay under your control</h2>
+        <p>To give Sergio a file yourself, type <code>@</code> followed by its path in your message.</p>
+      </div>
+      <ul class="rules">
+        <li><strong>One question per folder.</strong> Sergio asks before reading a folder, once. You can take that permission back at any time, under “Folders Sergio may read”.</li>
+        <li><strong>Asked before every change.</strong> Sergio asks before changing, sending or deleting a file. You may tell it to stop asking about one kind of action for the current session.</li>
+        <li><strong>What is saved.</strong> Lamalo AI saves what Sergio reads, files on your computer included, in the conversation. Deleting the conversation deletes it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tint" aria-labelledby="more">
+    <div class="wrap">
+      <h2 id="more">Good to know</h2>
+      <dl class="rows">
+        <div><dt>Updates</dt><dd>The program updates itself when it starts, and tells you when it did.</dd></div>
+        <div><dt>Checksum</dt><dd>Releases carry <code>lamalo.sha256</code>. The installer and the self-update check the download against it.</dd></div>
+        <div><dt>Languages</dt><dd>English, French, Spanish, German, Italian and Brazilian Portuguese. The program follows the language of your Lamalo AI profile.</dd></div>
+        <div><dt>For developers</dt><dd>With an engine key, run <code>lamalo --developer</code>: it asks for the key the first time and opens the engine's tools.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="https://lamalo.ai">Lamalo AI</a></li>
+      <li><a href="https://github.com/LamaLo-Reboot/lamalo/releases">Releases</a></li>
+      <li><a href="llms.txt">llms.txt</a></li>
+    </ul>
+    <p>Something wrong? Write to <a href="mailto:yacine@lamalo.ai">yacine@lamalo.ai</a>.</p>
+    <p>The public repository holds the downloads only; the source code is private.</p>
+  </div>
+</footer>
+
+<script>
+if (navigator.clipboard) {
+  for (const button of document.querySelectorAll('.command button')) {
+    button.hidden = false
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.parentElement.querySelector('code').textContent)
+        button.textContent = 'Copied'
+      } catch {
+        button.textContent = 'Select and copy'
+      }
+      setTimeout(() => { button.textContent = 'Copy' }, 2000)
+    })
+  }
+}
+</script>
+</body>
+</html>

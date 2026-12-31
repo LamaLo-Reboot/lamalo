@@ -1,45 +1,77 @@
-# Lamalo
+# Lamalo AI in your terminal
 
-**the Lamalo interface to the future**
+Talk to **Sergio**, Lamalo AI's assistant, from your terminal. Sergio can search the web, make images and documents,
+use the accounts you connected to Lamalo AI, call on your agents, and work with the files on your computer when you
+allow it.
 
-This repository is the **public distribution home for the Lamalo CLI** — one command-line
-tool to call a wide array of AI models, across providers and use-cases, through the Lamalo
-engine. It is **releases only**: no source lives here. Each release is the self-contained
-CLI binary, mirrored out from the (private) engine repository so anyone can download and
-install it without an account, a token, or a Python environment.
+The same in one page: <https://lamalo-reboot.github.io/lamalo/>
+
+Your conversations are saved in Lamalo AI, sorted by subject, and marked as coming from Sergio. What Lamalo AI
+remembers about you, Sergio knows too.
+
+## What you need
+
+- **A Lamalo AI account.** Sergio's messages use the same credits as your chats on the website.
+- **Linux** on a 64-bit Intel or AMD computer, as recent as Ubuntu 24.04 (glibc 2.39 or newer). There is no Windows or
+  Mac version yet.
+- **Docker**, only if you want Sergio to read or change files on your computer. Everything else works without it.
 
 ## Install
 
-On Ubuntu, install (and later upgrade) with a single line, then run it:
+Open a terminal, paste this line and press Enter:
 
-```bash
-curl -fsSL https://github.com/LamaLo-Reboot/lamalo/releases/latest/download/install-cli.sh | sh && lamalo
+```sh
+curl -fsSL https://github.com/LamaLo-Reboot/lamalo/releases/latest/download/install-cli.sh | sh
 ```
 
-`latest` always resolves to the newest release, so re-running the same line upgrades you.
-The first `lamalo` run prompts once for the engine URL + API key (saved to `~/.lamalo/.env`);
-every run after that is just `lamalo`. See [`INSTALL.md`](https://github.com/LamaLo-Reboot/lamalo/releases/latest/download/INSTALL.md)
-(published with each release) for the step-by-step, non-technical guide.
+The installer checks that your computer can run the program and that the download is intact. Then type:
 
-## What you get
+```sh
+lamalo
+```
 
-The CLI is an arrow-navigable terminal menu for the Lamalo engine:
+Choose **Sign in with Lamalo AI**, agree in the browser window that opens, and come back to the terminal.
 
-- **Use AI** — have a conversation or run a web search against the model pool (streamed,
-  with token-usage and sources).
-- **Manage models / pricing / use-cases / providers** — browse and curate the AI-models
-  catalog: per-use-case enablement and tier ratings, versioned pricing, and online
-  field verification.
+If the terminal answers "command not found", open a new terminal window and try again.
 
-The distributed binary targets the production engine by default and is self-contained —
-no Python, no checkout, no flags.
+<details>
+<summary>Install by hand</summary>
 
-## What's in this repo
+Download `lamalo` and `lamalo.sha256` from the [latest release](https://github.com/LamaLo-Reboot/lamalo/releases/latest)
+into the same folder, open a terminal there, then:
 
-- **GitHub Releases** — the CLI binary (`lamalo`), the one-line installer
-  (`install-cli.sh`), and the consumer install guide (`INSTALL.md`), one set per version.
-- This `README.md`.
+```sh
+sha256sum -c lamalo.sha256     # must answer: lamalo: OK
+chmod +x lamalo
+mkdir -p ~/.local/bin && mv lamalo ~/.local/bin/
+```
 
-That's it. The engine and CLI **source** are developed privately; only the compiled,
-secret-free artifacts are published here so the install one-liner stays open. Each release
-is cut automatically by pushing a version tag in the engine repo.
+</details>
+
+## Updates
+
+The program updates itself when it starts, and tells you when it did.
+
+## Your files
+
+- Sergio asks before reading a folder, once per folder. You can take that permission back at any time.
+- Sergio asks before changing, sending or deleting a file.
+- To give Sergio a file yourself, type `@` followed by its path in your message.
+- **Lamalo AI saves what Sergio reads**, files on your computer included, in the conversation. Deleting the
+  conversation deletes it.
+
+## Languages
+
+English, French, Spanish, German, Italian and Brazilian Portuguese. The program follows the language of your Lamalo AI
+profile.
+
+## For developers
+
+With an engine key, run `lamalo --developer`: it asks for the key the first time and opens the engine's tools.
+
+## About this repository
+
+It holds the downloads only: the program, its checksum and the installer, one set per
+[release](https://github.com/LamaLo-Reboot/lamalo/releases). The source code is private.
+
+Something wrong? Write to [yacine@lamalo.ai](mailto:yacine@lamalo.ai).
