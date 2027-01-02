@@ -11,7 +11,8 @@ remembers about you, Sergio knows too.
 
 ## What you need
 
-- **A Lamalo AI account.** Sergio's messages use the same credits as your chats on the website.
+- **A Lamalo AI account.** A free account is enough, with 100 credits a month: [create one](https://app.lamalo.ai/signup). Sergio's
+  messages use the same credits as your chats on the website.
 - **Linux** on a 64-bit Intel or AMD computer, as recent as Ubuntu 24.04 (glibc 2.39 or newer). There is no Windows or
   Mac version yet.
 - **Docker**, only if you want Sergio to read or change files on your computer. Everything else works without it.

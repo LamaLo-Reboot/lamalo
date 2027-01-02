@@ -11,7 +11,7 @@ Then choose "Sign in with Lamalo AI" and agree in the browser window that opens.
 
 ## Requirements
 
-- A Lamalo AI account. Sergio's messages use the same credits as chats on the website.
+- A Lamalo AI account. A free account is enough, with 100 credits a month (https://app.lamalo.ai/signup). Sergio's messages use the same credits as chats on the website.
 - Docker, only to let Sergio read or change files on the computer.
 
 ## Behaviour
